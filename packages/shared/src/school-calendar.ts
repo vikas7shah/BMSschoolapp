@@ -46,7 +46,7 @@ export const SCHOOL_EVENTS: SchoolEvent[] = [
 
   { date: '2026-12-01', endDate: '2026-12-02', title: 'Parent Observations', time: '8:30–9:15 am' },
   { date: '2026-12-04', title: 'Parent–Teacher Conferences', closed: true },
-  { date: '2026-12-16', title: 'Holiday Concert', time: '9:00 am' },
+  { date: '2026-12-18', title: 'Holiday Concert', time: '9:00 am' },
   { date: '2026-12-23', title: 'Half day — 11:30 dismissal for all children', halfDay: true },
   { date: '2026-12-24', endDate: '2027-01-01', title: 'Holiday Vacation', closed: true },
 
